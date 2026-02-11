@@ -1,30 +1,30 @@
-import { useState } from 'react';
-import './App.css';
-import FakeExtract from './FakeExtract';
+import { useState } from "react";
+import "./App.css";
+import FakeExtract from "./FakeExtract";
 
 function App() {
   const [form, setForm] = useState({
-    email: '',
-    phone: '',
-    role: '',
-    volume: '',
-    method: '',
-    pain: '',
-    price: '',
+    email: "",
+    phone: "",
+    role: "",
+    volume: "",
+    method: "",
+    pain: "",
+    price: "",
   });
 
   const handleChange = (e) =>
     setForm({ ...form, [e.target.name]: e.target.value });
 
   const handleSubmit = () => {
-    console.log('User Data:', form);
+    console.log("User Data:", form);
     alert("Thanks! You're on the waitlist 🚀");
   };
 
   return (
-    <div className="container-fluid px-lg-5 py-5">
+    <div className="container-fluid px-lg-5 py-5 p-4">
       {/* Header */}
-      <div className="text-center mb-5">
+      <div className="text-center mb-4">
         <h2 className="fw-semibold">AI Invoice Automation</h2>
         <p className="text-muted mx-auto" style={{ maxWidth: 620 }}>
           Upload invoices and receipts, and instantly convert them into
@@ -35,14 +35,14 @@ function App() {
       <div className="row">
         {/* LEFT DEMO */}
         <div className="col-lg-6 mb-5 mb-lg-0">
-          <div style={{ position: 'sticky', top: '40px' }}>
+          <div style={{ position: "sticky", top: "40px" }}>
             <h6 className="fw-semibold mb-3">Live Demo</h6>
 
             <div
-              className="p-4"
+              className="p-2"
               style={{
-                background: '#f7f7f7',
-                borderRadius: '12px',
+                background: "#f7f7f7",
+                borderRadius: "12px",
               }}
             >
               <FakeExtract />
@@ -97,7 +97,7 @@ function App() {
             onChange={handleChange}
           >
             <option value="">Select</option>
-            <option>{'<20'}</option>
+            <option>{"<20"}</option>
             <option>20–100</option>
             <option>100–500</option>
             <option>500+</option>
@@ -150,7 +150,7 @@ function App() {
           </select>
 
           <button className="btn btn-dark w-100 py-2" onClick={handleSubmit}>
-            Get Early Access
+            Get Early Access 🚀
           </button>
         </div>
       </div>
